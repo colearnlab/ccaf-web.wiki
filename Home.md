@@ -7,7 +7,7 @@ This wiki is intended to be a resource for both users and developers. It documen
 
 ## Introduction
 
-CCAF began as part of [Dr. Emma Mercier's](https://www.emmamercier.com/) [CSTEPS](https://www.colearnlab.org/csteps) project in 2015, and was improved through 2016 and 2017 for [CSTEPS 2](https://www.colearnlab.org/csteps2). [Greg Fabry](https://github.com/gregoryfabry) created the first version of CCAF and worked on its shared drawing and activity logging features through early 2017; [Ian Wells](https://github.com/imwells) took over in May of that year, adding [Lu Lawrence's](https://www.luettamae.com/) teacher visualization tool and various other features.
+CCAF began as part of [Dr. Emma Mercier's](https://www.emmamercier.com/) [CSTEPS](https://www.colearnlab.org/csteps) project in 2015, and was improved through 2016 and 2017 for [CSTEPS 2](https://www.colearnlab.org/csteps2). [Gregory Fabry](https://linkedin.com/in/gregoryfabry) created the first version of CCAF and worked on its shared drawing and activity logging features through early 2017; [Ian Wells](https://github.com/imwells) took over in May of that year, adding [Lu Lawrence's](https://www.luettamae.com/) teacher visualization tool and various other features.
 
 ## Software usage
 
