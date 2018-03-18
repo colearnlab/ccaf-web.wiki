@@ -14,20 +14,25 @@ CCAF began as part of [Dr. Emma Mercier's](https://www.emmamercier.com/) [CSTEPS
 ### Installation
 
 First, git-clone and enter the root directory:
+
     git clone https://github.com/colearnlab/ccaf-web.git
     cd ccaf-web
 
 Install server dependencies:
+
     npm install
 
 Copy some client libraries:
+
     cp fabric.js uuidv1.js public/lib/
 
 TO DO: include instructions for setting up OAuth
 
 Configure the server:
+
     cp .env.template .env
     vim .env
+
 Edit `.env` to specify a default admin user.
 
 While the CCAF client should work with any browser, we created it with Electron in mind because of its kiosk mode. Simply create an Electron project with its `resources/app/main.js` pointed at your server.
@@ -35,11 +40,14 @@ While the CCAF client should work with any browser, we created it with Electron 
 ### Running
 
 Start the server:
+    
     npm run start
 
 On CCAF's first run, sign in from a client using the default admin account you specified in `.env`. Once signed in, you may add other user accounts using the admin page. You may kill the server with Ctrl+C.
 
-For convenience and logging, use `ccaf.sh` to start and stop the server: `ccaf.sh <start | stop | restart>`
+For convenience and logging, use `ccaf.sh` to start and stop the server: 
+
+    ccaf.sh <start | stop | restart>
 
 TO DO: teacher instructions, student instructions, admin instructions
 TO DO: code map
